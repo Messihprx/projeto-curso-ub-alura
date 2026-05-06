@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --cor-fundo: black;
+  --cor-sec: aqua;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  box-sizing: border-box;
+  background-color: var(--cor-fundo);
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+strong {
+  color: var(--cor-sec);
+}
+
+.apresentacao {
+  padding: 50px 15%;
+  display: flex;  
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 82px;
+}
+
+.apresentacao-conteudo {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+h1 {
+  font-size: 2.25rem;
+  font-family: "Krona One", sans-serif;
+}
+
+p {
+  font-size: 1.5rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+.apresentacao-subtitulo {
+  font-family: "Krona One", sans-serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+}
+
+.apresentacao-links {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.apresentacao-links-links {
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: center;
+  width: 50%;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 21.5px 0;
+  text-decoration: none;
+  color: white;
+  border: 2px solid var(--cor-sec);
+  gap: 16px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.apresentacao-links-links:hover {
+  background-color: #272727;
+  transform: scale(1.05);
+}
+
+
+.imagem_guaxinim {
+  width: 50%;
+}
+
+.rodape {
+  padding: 28px;
+  color: var(--cor-fundo);
+  background-color: var(--cor-sec);
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.cabecalho {
+  padding: 2% 15%;
+}
+
+.cabecalho-link {
+  font-size: 1.125rem;
+  color: var(--cor-sec);
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+}
+
+.cabecalho-link:hover{
+  color: blue;
+}
+
+.cabecalho-menu {
+  display: flex;
+  gap: 80px;
+}
+
+ul {
+  font-family: "Monserrat", sans-serif;
+  font-size: 1.5rem;
+}
+
+@media (max-width: 1200px) {
+
+  .cabecalho {
+    padding: 6%;
+  }
+
+  .cabecalho-menu {
+    justify-content: center;
+  }
+
+  .apresentacao {
+    flex-direction: column-reverse;
+    padding: 5%;
+  }
+
+  .apresentacao-conteudo {
+    width: auto;
+  }
+}
